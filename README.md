@@ -1,1 +1,11 @@
 # qa_python
+test_add_new_book_add_two_books - проверка добавления
+test_add_new_book_invalid_name_not_added - проверка ограничения длины
+test_add_new_book_duplicate_not_added_twice- проверка дубликатов
+test_set_book_genre_valid_genre_set_successfully - проверка допустимого жанра
+test_set_book_genre_invalid_genre_not_changed - проверка недопустимого жанра
+test_get_books_with_specific_genre_returns_correct_books - проверка соответствия жанру
+test_get_books_for_children_excludes_age_restricted_genres - проверка исключения возрастных жанров
+test_add_book_in_favorites_adds_book_once - проверка повторного добавления
+test_add_book_in_favorites_not_added_if_not_in_books - проверка несуществующей книги
+test_delete_book_from_favorites_removes_book - проверка удаления
